@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة ipython للغة APL
 
 الطرفية التفاعلية. كلمات عربية للغة APL تلف حزمة Python الحقيقية `IPython`.
